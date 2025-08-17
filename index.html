@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة المهام</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="todo-container">
+        <h1>📝 قائمة المهام</h1>
+        <p class="subtitle">أضف مهامك وتابع إنجازاتك بسهولة</p>
+        
+        <div class="input-section">
+            <div class="add-task-form">
+                <input type="text" id="taskInput" placeholder="أدخل مهمة جديدة..." maxlength="100">
+                <button type="button" id="addTaskBtn">إضافة مهمة</button>
+            </div>
+        </div>
+        
+        <div class="controls-section">
+            <button type="button" id="sortBtn" class="control-btn">ترتيب أبجدي</button>
+            <button type="button" id="resetBtn" class="control-btn">الترتيب الأصلي</button>
+            <button type="button" id="clearAllBtn" class="control-btn danger">مسح الكل</button>
+        </div>
+        
+        <div class="tasks-section">
+            <div class="tasks-header">
+                <h3>المهام (<span id="taskCount">0</span>)</h3>
+            </div>
+            <ul id="tasksList" class="tasks-list">
+                <li class="empty-state">
+                    <div class="empty-icon">📋</div>
+                    <p>لا توجد مهام حتى الآن</p>
+                    <small>أضف مهمتك الأولى أعلاه</small>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
